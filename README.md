@@ -1,4 +1,5 @@
 # 🔐 LookLock – AI-Powered Contactless Attendance & Access Management System
+[![Architecture diagram of unnatisaraswat/looklock](https://gitdiagram.com/unnatisaraswat/looklock/diagram.png)](https://gitdiagram.com/unnatisaraswat/looklock?utm_source=readme&utm_medium=picture)
 <img width="5229" height="3560" alt="diagram (2)" src="https://github.com/user-attachments/assets/d3431005-edad-4b36-afc9-510fa2274ee1" />
 
 
